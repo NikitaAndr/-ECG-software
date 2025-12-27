@@ -1,0 +1,8 @@
+То, на что опирались:
+
+* Структура проекта: https://gist.github.com/davidfowl/ed7564297c61fe9ab814
+* Данные обработки: https://disk.yandex.ru/d/SpIR4vLonls0Xg 
+* Похожий проект: https://github.com/ArtikBoom3007/Diplomas
+* Похожие проекты (документы):
+** Кравченко: https://disk.yandex.ru/i/O0hmH7g1Z96CrQ 
+** Тлишева: https://disk.yandex.ru/i/E6P4P-jMXc_BIg
